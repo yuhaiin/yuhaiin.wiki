@@ -42,3 +42,9 @@ Download [mingw-w64-release](https://sourceforge.net/projects/mingw-w64/files/mi
 windres.exe -o yuhaiin_windows_amd64.syso yuhaiin.rc
 windres.exe -F pe-i386 -o yuhaiin_windows_386.syso yuhaiin.rc
 ```
+
+## generate gRPC and protobuf
+```shell
+protoc --go_out=plugins=grpc:. --go_opt=paths=source_relative api/api.proto
+protoc --go_out=plugins=grpc:. --go_opt=paths=source_relative config/config.proto
+```
