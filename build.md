@@ -35,3 +35,10 @@ go build -ldflags="-H windowsgui -w -s" -tags api -o deploy/windows/yuhaiin_kern
 Or  
 - Download [dll_windows/Release](https://github.com/Asutorufa/yuhaiin/tree/master/gui/sysproxy/dll_windows/Release)  
 Then Move x86/x64 Folder to deploy/windows/static/dll/
+
+## Windows syso
+Download [mingw-w64-release](https://sourceforge.net/projects/mingw-w64/files/mingw-w64/mingw-w64-release/) and Set Environment Variables
+```cmd
+windres.exe -o yuhaiin_windows_amd64.syso yuhaiin.rc
+windres.exe -F pe-i386 -o yuhaiin_windows_386.syso yuhaiin.rc
+```
