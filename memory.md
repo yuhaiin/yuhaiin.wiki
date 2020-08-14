@@ -1,0 +1,4 @@
+- kernel = 10486 CIDR + 127598 domain + DNS/Match cache = 54MB.  
+- Qt Gui = 20MB.  
+- Because of the Go GC, Reimport Rule will make the memory big, but this is not memory leak, it has a limit(e.g: above-mentioned example is 180M).  
+        - > [Do I need to set a map to nil in order for it to be garbage collected?](https://stackoverflow.com/questions/36747776/do-i-need-to-set-a-map-to-nil-in-order-for-it-to-be-garbage-collected)  
